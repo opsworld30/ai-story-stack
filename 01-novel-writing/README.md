@@ -27,6 +27,7 @@ Only packages with explicit redistribution permission and reviewed dependency sc
 - [Author Toolkit](./rhavekost__author-toolkit/)
 - [wgwtest novel-writing](./wgwtest__novel-writing/)
 - [Wordflow novel-writing skills](./wordflowlab__novel-writer-skills/)
+- [Wordflow · Style Detector](./wordflowlab__novel-writer-skills/style-detector/UPSTREAM.md): style-intent detection and conflict resolution with five included writing-style guides. Entry: [SKILL.md](./wordflowlab__novel-writer-skills/style-detector/templates/skills/quality-assurance/style-detector/SKILL.md).
 - [Chinese Novel Workflow](./wp1020__Chinese-Novel-Workflow/)
 - [Oh Story](./zenstory-ai__oh-story-claudecode/)
 
