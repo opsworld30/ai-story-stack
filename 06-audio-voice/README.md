@@ -4,8 +4,8 @@
 
 ## 实际收录统计
 
-- **11 个完整 Skill 包 / 11 个 Skill 入口**。
-- **7 个上游来源仓库**：Emily2040/seedance-2.0、Runware/runware-skills、NanmiCoder/creator-pipeline、awesome-genmedia/skills、AlterLab-IEU/AlterLab-FC-Skills、calesthio/generative-media-skills、Barty-Bart/motion-graphics。
+- **13 个完整 Skill 包 / 13 个 Skill 入口**。
+- **9 个上游来源仓库**：Emily2040/seedance-2.0、Runware/runware-skills、NanmiCoder/creator-pipeline、awesome-genmedia/skills、AlterLab-IEU/AlterLab-FC-Skills、calesthio/generative-media-skills、Barty-Bart/motion-graphics、MiniMax-AI/skills、crazynomad/skills。
 
 ## Skill 清单
 
@@ -21,6 +21,8 @@
 | [music-generation](./awesome-genmedia__skills/music-generation/SKILL.md) | 按场景、流派、情绪、BPM 与乐器生成器乐和配乐 | awesome-genmedia/skills | MIT |
 | [alterlab-genai-voice-designer](./AlterLab-IEU__AlterLab-FC-Skills/alterlab-genai-voice-designer/SKILL.md) | ElevenLabs 音色设计、情绪表演与语音导演 | AlterLab-IEU/AlterLab-FC-Skills | MIT |
 | [elevenlabs-tts](./calesthio__generative-media-skills/elevenlabs-tts/SKILL.md) | TTS 生产、发音、分段/流式生成、质量与权利检查 | calesthio/generative-media-skills | MIT |
+| [minimax-music-gen](./MiniMax-AI__skills/minimax-music-gen/SKILL.md) | 人声歌曲、纯音乐、歌词优化与参考音频翻唱 | MiniMax-AI/skills | MIT |
+| [tts](./crazynomad__skills/tts/SKILL.md) | Apple Silicon/MLX 本地 TTS、STT 与音色克隆 | crazynomad/skills | MIT |
 | [sound-effects](./Barty-Bart__motion-graphics/sound-effects/SKILL.md) | 视频剪辑声音设计、节拍对齐、音效铺设与响度检查；包含 109 个逐项列出来源的 CC0 OGG | Barty-Bart/motion-graphics | MIT (code/docs) + CC0 1.0 (bundled OGG) |
 
 ## 运行依赖
@@ -41,3 +43,9 @@ Runware 的五个结果型 Skill 依赖 [Agent Tools 分类中的基础 Skill](.
 - The package contains 109 bundled OGG assets. The upstream `LICENSES.md` records a source URL and CC0 1.0 declaration for each file; the 103 alternatives are also marked CC0 in `sfx/manifest.json`. The upstream maintainer states the Freesound entries were checked on 2026-10-12; this repository preserves that evidence but does not claim to have independently re-opened all 109 source pages.
 - Mixkit sounds are external runtime downloads under the Mixkit Free License and are not included here. The optional 4.88 MB demo GIF was not mirrored; the package README links to its immutable upstream URL.
 - See the package `UPSTREAM.md` for the fixed source commit, file counts, synchronization time and exact scope.
+
+
+## Runtime dependencies
+
+- MiniMax Music Generation requires the separately installed `mmx` CLI and a user-provided MiniMax API key. Neither credentials nor model weights are included.
+- Crazynomad TTS uses the external [3Craft/tts Vox CLI](https://github.com/3Craft/tts). The CLI and model weights are not bundled; review that dependency's own license and platform requirements.

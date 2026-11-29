@@ -6,8 +6,8 @@
 
 ## 实际收录统计
 
-- **5 个 Skill 包 / 5 个 Skill 入口**，对应 5 个 `SKILL.md` 和 5 份 `UPSTREAM.md`。
-- **4 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`。
+- **6 个 Skill 包 / 6 个 Skill 入口**，对应 6 个 `SKILL.md` 和 6 份 `UPSTREAM.md`。
+- **5 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`、`liyue-aigc/female-portrait-director`。
 
 ## Skill 清单
 
@@ -18,3 +18,4 @@
 | [novel-characters](./eternityspring__shuohao-skills/novel-characters/SKILL.md) | eternityspring/shuohao-skills | Apache-2.0 |
 | [sd-asset-engine](./lixiaoxiao9888-create__manju-laoli-skill/sd-asset-engine/SKILL.md) | lixiaoxiao9888-create/manju-laoli-skill | MIT |
 | [seedance-characters](./Emily2040__seedance-2.0/seedance-characters/SKILL.md) | Emily2040/seedance-2.0 | MIT |
+| [female-portrait-director](./liyue-aigc__female-portrait-director/female-portrait-director/SKILL.md) | liyue-aigc/female-portrait-director | MIT |
