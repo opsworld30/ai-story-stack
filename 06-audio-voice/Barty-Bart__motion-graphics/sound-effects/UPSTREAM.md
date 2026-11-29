@@ -19,3 +19,11 @@ Mixkit assets are fetched at runtime by the upstream Skill and are expressly not
 ## Runtime notes
 
 The upstream documentation lists ffmpeg and Python 3.10+ and describes installing librosa in a project-local virtual environment. This mirror is static only: no scripts were executed and no dependencies were installed.
+
+
+## Optional documentation asset not copied
+
+- **Source path:** `docs/sound-effects.gif`
+- **Size:** 4,880,030 bytes
+- **Upstream Git Blob SHA:** `88b082bc8e485cae80ede800781269d7e4424c37`
+- **Reason:** the GitHub base64 file fetch returned an empty payload for this 4.88 MB optional demo image. It is outside the registered Skill subtree and is not a runtime dependency. The mirrored Skill README links to the immutable upstream URL instead.
