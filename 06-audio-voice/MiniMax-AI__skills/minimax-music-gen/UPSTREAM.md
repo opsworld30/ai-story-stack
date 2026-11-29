@@ -1,6 +1,7 @@
 # Upstream record — minimax-music-gen
 
-- Upstream repository: https://github.com/MiniMax-AI/skills
+- Upstream repository: 
+- Upstream branch: `main`https://github.com/MiniMax-AI/skills
 - Source Skill path: `skills/minimax-music-gen`
 - Skill URL: https://github.com/MiniMax-AI/skills/tree/a7bb7f2278ab00b623146a2a72d64555115f1478/skills/minimax-music-gen
 - Pinned upstream commit (latest commit touching this Skill path): `a7bb7f2278ab00b623146a2a72d64555115f1478`

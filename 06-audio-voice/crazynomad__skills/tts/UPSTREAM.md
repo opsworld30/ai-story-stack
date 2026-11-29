@@ -1,6 +1,7 @@
 # Upstream record — tts
 
-- Upstream repository: https://github.com/crazynomad/skills
+- Upstream repository: 
+- Upstream branch: `main`https://github.com/crazynomad/skills
 - Source Skill path: `tts`
 - Skill URL: https://github.com/crazynomad/skills/tree/34c38b3f0325d499c4c33943378ab8f2d9e08ec0/tts
 - Pinned upstream commit (latest commit touching this Skill path): `34c38b3f0325d499c4c33943378ab8f2d9e08ec0`

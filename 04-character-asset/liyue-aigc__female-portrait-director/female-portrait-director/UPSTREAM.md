@@ -1,6 +1,7 @@
 # Upstream record — Female Portrait Director
 
-- Upstream repository: https://github.com/liyue-aigc/female-portrait-director
+- Upstream repository: 
+- Upstream branch: `main`https://github.com/liyue-aigc/female-portrait-director
 - Source Skill path: `skills/female-portrait-director`
 - Skill URL: https://github.com/liyue-aigc/female-portrait-director/tree/8cddecd6786d187688e8e89a1f606540186a962f/skills/female-portrait-director
 - Pinned upstream commit (latest commit touching this Skill path): `8cddecd6786d187688e8e89a1f606540186a962f`
