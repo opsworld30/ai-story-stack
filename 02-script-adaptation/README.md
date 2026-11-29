@@ -6,8 +6,8 @@
 
 ## 实际收录统计
 
-- **13 个 Skill 包 / 13 个 Skill 入口**：逐个对应当前目录中的 13 个 `SKILL.md` 和 13 份 `UPSTREAM.md`。
-- **6 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`zkhyww/ai-short-drama-skills`、`VanGong1999/openwriting-skills`、`Deupaxx/EveryDay-Writer`。
+- **14 个 Skill 包 / 14 个 Skill 入口**：逐个对应当前目录中的 13 个 `SKILL.md` 和 13 份 `UPSTREAM.md`。
+- **7 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`zkhyww/ai-short-drama-skills`、`VanGong1999/openwriting-skills`、`Deupaxx/EveryDay-Writer`。
 - 统计按当前公开库文件树核对，不把上游仓库数当成 Skill 包数量。
 
 ## Skill 清单
@@ -27,3 +27,4 @@
 | [drama-crew](./zkhyww__ai-short-drama-skills/drama-crew/SKILL.md) | zkhyww/ai-short-drama-skills | MIT |
 | [short-drama-manhua](./VanGong1999__openwriting-skills/short-drama-manhua/SKILL.md) | VanGong1999/openwriting-skills | MIT |
 | [script-writing](./Deupaxx__EveryDay-Writer/script-writing/SKILL.md) | Deupaxx/EveryDay-Writer | MIT |
+| [short-drama](./0xsline__short-drama/short-drama/SKILL.md) | 0xsline/short-drama | MIT |

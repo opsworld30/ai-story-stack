@@ -4,8 +4,8 @@
 
 ## 实际收录统计
 
-- **5 个 Skill 包 / 11 个 Skill 入口**，对应 11 个 `SKILL.md` 和 5 份 `UPSTREAM.md`。
-- **4 个上游来源仓库**：`zenstory-ai/drama-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`。
+- **6 个 Skill 包 / 12 个 Skill 入口**，对应 11 个 `SKILL.md` 和 5 份 `UPSTREAM.md`。
+- **5 个上游来源仓库**：`zenstory-ai/drama-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`。
 
 ## Skill 清单
 
@@ -15,6 +15,7 @@
 | [short-drama-review](./zenstory-ai__drama-skills/short-drama-review/SKILL.md) | zenstory-ai/drama-skills | MIT |
 | [sd-qc-engine](./lixiaoxiao9888-create__manju-laoli-skill/sd-qc-engine/SKILL.md) | lixiaoxiao9888-create/manju-laoli-skill | MIT |
 | [seedance-antislop](./Emily2040__seedance-2.0/seedance-antislop/SKILL.md) | Emily2040/seedance-2.0 | MIT |
+| [screenwriter-skill](./vi7qy__screenwriter-skill/screenwriter-skill/SKILL.md) | vi7qy/screenwriter-skill | MIT |
 
 
 ## 小说稿件编辑与读者反馈
