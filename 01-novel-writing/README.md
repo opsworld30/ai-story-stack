@@ -6,6 +6,7 @@ Only packages with explicit redistribution permission and reviewed dependency sc
 
 ## Packages
 
+- [XuanRanL Webnovel Writer · webnovel-learn](./XuanRanL__webnovelwriter/webnovel-learn/UPSTREAM.md): extract reusable writing patterns from a session and append them to the project-local memory file. Entry: [SKILL.md](./XuanRanL__webnovelwriter/webnovel-learn/SKILL.md).
 - [Everyday Writer · scene-structure](./Deupaxx__EveryDay-Writer/scene-structure/UPSTREAM.md): scene-level fiction writing with shared voice, workspace and onboarding dependencies. Entry point: [SKILL.md](./Deupaxx__EveryDay-Writer/scene-structure/SKILL.md).
 - [Everyday Writer · world-builder](./Deupaxx__EveryDay-Writer/world-builder/UPSTREAM.md): world bible questioning, manuscript cartography, continuity and Obsidian graph output. Entry point: [SKILL.md](./Deupaxx__EveryDay-Writer/world-builder/SKILL.md).
 - [WordTact / novel-superpower — 1 dispatcher + 8 sub-Skills](./1GggG1__WordTact/novel-superpower/UPSTREAM.md): Chinese long-form fiction workflow with discussion, expansion, dialogue, project QA, tagging and vault maintenance. Entry point: [SKILL.md](./1GggG1__WordTact/novel-superpower/SKILL.md).
