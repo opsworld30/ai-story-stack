@@ -3,12 +3,16 @@
 - Repository: https://github.com/zenstory-ai/drama-skills
 - Branch: `main`
 - Skill path: `skills/short-drama-review`
-- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-review
-- Upstream commit: `82a1ce5750138ada79be6904d1ec72d6a285105d`
-- Upstream directory updated: 2026-11-24T16:24:20Z (UTC)
-- License: `MIT` (repository-root `LICENSE`, copied unchanged)
+- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/028d8698c5ce18d66dba4d6e975fa82fb294869e/skills/short-drama-review
+- Upstream commit: `028d8698c5ce18d66dba4d6e975fa82fb294869e`
+- Upstream directory updated: 2026-12-01T10:14:15Z (UTC)
+- License: `MIT` (repository-root `LICENSE`, retained unchanged)
+- Upstream Skill-directory files: 9
 - Mirrored file count: 11 (includes `LICENSE` and this `UPSTREAM.md`)
-- Sync timestamp: 2026-11-24T16:27:52Z (UTC)
-- Scope: all regular files under the Skill directory, including `SKILL.md`, agents, assets, references, templates and scripts where present.
-- Excluded: repository-level documentation and files outside this Skill directory.
-- Note: Static mirror only; scripts and dependencies were not executed or installed. Related sibling Skills are tracked as separate packages.
+- Sync timestamp: 2026-12-01T15:56:55Z (UTC)
+- Scope: all regular files under this Skill directory, including `SKILL.md`, agents, assets, references, templates and scripts where present.
+- Excluded: repository-level documentation, CI/release files, tests, development notes and files outside this Skill directory. Related sibling Skills remain separate packages.
+- Note: Static mirror only; scripts and dependencies were not executed or installed. No Skill-directory files were added or removed in this update; the existing file set was updated in place.
+
+## Updated package files
+- Updated `references/rubric-story-script.md`

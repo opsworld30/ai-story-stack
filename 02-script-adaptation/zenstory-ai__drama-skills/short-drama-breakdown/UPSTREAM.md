@@ -3,12 +3,16 @@
 - Repository: https://github.com/zenstory-ai/drama-skills
 - Branch: `main`
 - Skill path: `skills/short-drama-breakdown`
-- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-breakdown
-- Upstream commit: `83c28c6bd822eb05f4cc9cef2530c0f4eed8efc1`
-- Upstream directory updated: 2026-11-22T06:30:42Z (UTC)
-- License: `MIT` (repository-root `LICENSE`, copied unchanged)
+- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/be25f29b2968fd40d4fe740ea2abc0601708d5db/skills/short-drama-breakdown
+- Upstream commit: `be25f29b2968fd40d4fe740ea2abc0601708d5db`
+- Upstream directory updated: 2026-12-01T06:09:20Z (UTC)
+- License: `MIT` (repository-root `LICENSE`, retained unchanged)
+- Upstream Skill-directory files: 8
 - Mirrored file count: 10 (includes `LICENSE` and this `UPSTREAM.md`)
-- Sync timestamp: 2026-11-22T15:56:19Z (UTC)
-- Excluded: repository-level documentation and files outside this Skill directory.
-- Removed from prior mirror because absent from this upstream revision: `scripts/selftest.py`.
-- Note: Static mirror only; scripts and dependencies were not executed or installed.
+- Sync timestamp: 2026-12-01T15:56:55Z (UTC)
+- Scope: all regular files under this Skill directory, including `SKILL.md`, agents, assets, references, templates and scripts where present.
+- Excluded: repository-level documentation, CI/release files, tests, development notes and files outside this Skill directory. Related sibling Skills remain separate packages.
+- Note: Static mirror only; scripts and dependencies were not executed or installed. No Skill-directory files were added or removed in this update; the existing file set was updated in place.
+
+## Updated package files
+- Updated `scripts/breakdown_tool.py`

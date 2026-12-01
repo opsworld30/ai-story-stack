@@ -3,18 +3,18 @@
 - Repository: https://github.com/zenstory-ai/drama-skills
 - Branch: `main`
 - Skill path: `skills/short-drama-video-prompts`
-- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/9662b9a130061429fa84c6e54fc39e8d810bb052/skills/short-drama-video-prompts
-- Upstream commit: `9662b9a130061429fa84c6e54fc39e8d810bb052`
-- Upstream directory updated: 2026-12-01T03:44:45Z (UTC)
-- License: `MIT` (repository-root `LICENSE`, copied unchanged)
+- Skill URL: https://github.com/zenstory-ai/drama-skills/tree/67645cc8aea72ef2d4e9e99d11e88eb2510b9d5c/skills/short-drama-video-prompts
+- Upstream commit: `67645cc8aea72ef2d4e9e99d11e88eb2510b9d5c`
+- Upstream directory updated: 2026-12-01T09:43:02Z (UTC)
+- License: `MIT` (repository-root `LICENSE`, retained unchanged)
 - Upstream Skill-directory files: 14
-- Mirrored file count: 16 (14 Skill files, original `LICENSE`, and this `UPSTREAM.md`)
-- Sync timestamp: 2026-12-01T03:57:33Z (UTC)
-- Excluded: repository-level documentation and files outside this Skill directory.
-- Note: Static mirror only; scripts and dependencies were not executed or installed.
+- Mirrored file count: 16 (includes `LICENSE` and this `UPSTREAM.md`)
+- Sync timestamp: 2026-12-01T15:56:55Z (UTC)
+- Scope: all regular files under this Skill directory, including `SKILL.md`, agents, assets, references, templates and scripts where present.
+- Excluded: repository-level documentation, CI/release files, tests, development notes and files outside this Skill directory. Related sibling Skills remain separate packages.
+- Note: Static mirror only; scripts and dependencies were not executed or installed. No Skill-directory files were added or removed in this update; the existing file set was updated in place.
 
 ## Updated package files
-- Updated `SKILL.md`
-- Added `references/kling-4.0.md` and `references/magi-2.md`
-- Updated `references/minimax-h3.md` and `references/model-and-delivery-profiles.md`
-- Other Skill-directory files and the original MIT license are unchanged.
+- Updated `references/minimax-h3.md`
+- Updated `references/performance-action-timing.md`
+- Updated `references/seedance-2.5.md`
