@@ -7,7 +7,7 @@
 ## 实际收录统计
 
 - **9 个 Skill 包 / 9 个 Skill 入口**，对应 9 个 `SKILL.md` 和 9 份 `UPSTREAM.md`。
-- **7 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`、`kevinchin12/storyboard-director`、`0xhughs/director-skills`。
+- **7 个上游来源仓库**：`zenstory-ai/drama-skills`、`eternityspring/shuohao-skills`、`lixiaoxiao9888-create/manju-laoli-skill`、`Emily2040/seedance-2.0`、`kevinchin12/storyboard-director`、`0xhughs/director-skills`、`wuwangzhang1216/DirectorSKILL`。
 
 ## Skill 清单
 
