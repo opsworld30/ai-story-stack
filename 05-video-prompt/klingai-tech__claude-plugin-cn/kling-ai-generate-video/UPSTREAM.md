@@ -3,25 +3,26 @@
 - **Source repository:** `klingai-tech/claude-plugin-cn`
 - **Source branch:** `main`
 - **Source directory:** `skills/kling-ai-generate-video`
-- **Skill URL:** https://github.com/klingai-tech/claude-plugin-cn/tree/main/skills/kling-ai-generate-video
-- **Entry file:** `skills/kling-ai-generate-video/SKILL.md`
-- **Upstream directory commit:** `b6fab2b12d159301038a726716e3fc35e4e18ca7`
-- **Upstream directory updated at (UTC):** `2026-11-20T02:58:05Z`
-- **License:** MIT — root `LICENSE` from the source repository, copied unchanged into this package.
-- **Synchronized at (UTC):** `2026-11-23T04:22:53Z`
+- **Skill URL:** https://github.com/klingai-tech/claude-plugin-cn/tree/c00de929a383f0afacaae605e3e8f598754fbf99/skills/kling-ai-generate-video
+- **Entry file:** https://github.com/klingai-tech/claude-plugin-cn/blob/c00de929a383f0afacaae605e3e8f598754fbf99/skills/kling-ai-generate-video/SKILL.md
+- **Upstream directory commit:** `c00de929a383f0afacaae605e3e8f598754fbf99`
+- **Upstream directory updated at (UTC):** `2026-12-02T05:10:09Z`
+- **License:** MIT — original Skill-level `LICENSE` retained verbatim; repository-root MIT `LICENSE` is also retained at the package collection root.
+- **Synchronized at (UTC):** `2026-12-02T15:55:35Z`
 
-## Package contents
+## Published Skill files
 
-- `skills/kling-ai-generate-video/SKILL.md`
-- `skills/kling-ai-generate-video/references/model-routing.md`
-- `skills/kling-ai-generate-video/references/motion-and-shots.md`
-- `skills/kling-ai-generate-video/references/scene-patterns.md`
+- `SKILL.md`
+- `references/model-routing.md`
+- `references/motion-and-shots.md`
+- `references/scene-patterns.md`
 
 - **Functional upstream files:** 4
-- **Package license:** original MIT text, retained verbatim.
-- **Shared connection configuration:** the bundle-level `.mcp.json` records the official China endpoint `https://klingai.com/mcp/plugin`. It contains no credentials; the host performs OAuth.
-- **Dependency closure:** This Skill links to the sibling `kling-ai` core Skill and its shared capability, parameter, asset and tool-workflow references. The core Skill is included as a sibling package in this bundle.
+- **Published package files:** 4 functional files + `LICENSE` + `UPSTREAM.md`
+- **Dependency closure:** 依赖同一上游仓库中的 `kling-ai` 共享路由 Skill；兄弟包路径保持同级，跨 Skill 相对链接有效。
+- Shared MCP configuration: `../.mcp.json` is retained at the source-repository package root; it contains the public MCP endpoint configuration and no credential.
+- The MIT notice applies to plugin source files, not the Kling AI service, third-party models, or generated content.
 
 ## Exclusions
 
-Only the Agent Skill directory and its referenced Markdown dependencies are copied. The upstream plugin's marketplace/manifest files, README/marketing material, icon asset, release checklist, package metadata and tests are not part of this Skill package. No upstream script was executed. The MIT notice applies to the plugin source only; it does not license the Kling AI service or generated content.
+The public package excludes plugin-marketplace manifests, host-specific installation metadata, unrelated Skills, tests, development-only scripts, release material, and internal collection records. No script, installer, or test was executed.
