@@ -4,8 +4,8 @@
 
 ## 实际收录统计
 
-- **13 个完整 Skill 包 / 13 个 Skill 入口**。
-- **9 个上游来源仓库**：Emily2040/seedance-2.0、Runware/runware-skills、NanmiCoder/creator-pipeline、awesome-genmedia/skills、AlterLab-IEU/AlterLab-FC-Skills、calesthio/generative-media-skills、Barty-Bart/motion-graphics、MiniMax-AI/skills、crazynomad/skills。
+- **14 个完整 Skill 包 / 14 个 Skill 入口**。
+- **10 个上游来源仓库**：Emily2040/seedance-2.0、Runware/runware-skills、NanmiCoder/creator-pipeline、awesome-genmedia/skills、AlterLab-IEU/AlterLab-FC-Skills、calesthio/generative-media-skills、Barty-Bart/motion-graphics、MiniMax-AI/skills、crazynomad/skills。
 
 ## Skill 清单
 
@@ -24,6 +24,7 @@
 | [minimax-music-gen](./MiniMax-AI__skills/minimax-music-gen/SKILL.md) | 人声歌曲、纯音乐、歌词优化与参考音频翻唱 | MiniMax-AI/skills | MIT |
 | [tts](./crazynomad__skills/tts/SKILL.md) | Apple Silicon/MLX 本地 TTS、STT 与音色克隆 | crazynomad/skills | MIT |
 | [sound-effects](./Barty-Bart__motion-graphics/sound-effects/SKILL.md) | 视频剪辑声音设计、节拍对齐、音效铺设与响度检查；包含 109 个逐项列出来源的 CC0 OGG | Barty-Bart/motion-graphics | MIT (code/docs) + CC0 1.0 (bundled OGG) |
+| [tts-production](./Galbaz1__video-research-mcp/tts-production/skills/tts-production/SKILL.md) | ElevenLabs 旁白/TTS 生产、试听、时间戳、FFmpeg 混音与质量检查 | Galbaz1/video-research-mcp | MIT |
 
 ## 运行依赖
 
@@ -49,3 +50,8 @@ Runware 的五个结果型 Skill 依赖 [Agent Tools 分类中的基础 Skill](.
 
 - MiniMax Music Generation requires the separately installed `mmx` CLI and a user-provided MiniMax API key. Neither credentials nor model weights are included.
 - Crazynomad TTS uses the external [3Craft/tts Vox CLI](https://github.com/3Craft/tts). The CLI and model weights are not bundled; review that dependency's own license and platform requirements.
+
+
+## TTS Production package notes
+
+- The package preserves the TTS entry Skill, its FFmpeg audio reference, the linked narration-audition reference under the original sibling path, the upstream root MIT LICENSE and `UPSTREAM.md`. It is a functional Skill package, not a clone of the MCP application. No API keys, voice identifiers, audio samples or generated media are included.
