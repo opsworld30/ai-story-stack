@@ -18,3 +18,13 @@
 - Updated `references/minimax-h3.md`
 - Updated `references/performance-action-timing.md`
 - Updated `references/seedance-2.5.md`
+
+
+## Incremental update — 2026-12-09
+
+- Upstream repository: `zenstory-ai/drama-skills`
+- Upstream path commit: `9eaae9b479375275e790f92c1884b12adf489f6e`
+- Upstream path updated at: `2026-12-09T07:32:36Z` (UTC)
+- License: MIT (original package LICENSE retained)
+- Updated package files: `SKILL.md`, `references/happywan.md (new)`
+- Static copy only; no scripts, dependencies, tests, or workflows were executed.
